@@ -2,7 +2,7 @@
 
 ## Objective
 
-The objective of this program is to **implement a Generic SLR (Simple LR) Parser** in Java that works for **any given context-free grammar**.
+The objective of this program is to implement a **Generic SLR (Simple LR) Parser** in Java that works for **any given context-free grammar**.
 The program automatically:
 
 * Accepts grammar rules as input
@@ -10,7 +10,7 @@ The program automatically:
 * Constructs LR(0) item sets
 * Builds the SLR parsing table (ACTION and GOTO)
 * Simulates shift–reduce parsing
-* Determines whether an input string is **accepted or rejected** by the grammar
+* Determines whether an input string is **accepted or rejected**
 
 This project helps in understanding the **internal working of SLR parsing**.
 
@@ -39,7 +39,7 @@ SLRParser_Generic.java
 README.md
 ```
 
-> The entire implementation is contained in **one Java file**.
+The entire implementation is contained in **one Java file**.
 
 ---
 
@@ -54,7 +54,7 @@ README.md
 Example:
 
 ```
-Enter number of productions: 4
+Enter number of productions: 
 S->CC
 S->C
 C->cC
@@ -80,9 +80,10 @@ The program prints:
 * SLR parsing table
 * Parsing steps in tabular format:
 
-  ```
-  Step | Stack | Input | Remaining Input | Action
-  ```
+```
+Step | Stack | Input | Remaining Input | Action
+```
+
 * Final result:
 
   * `Input ACCEPTED`
@@ -92,35 +93,18 @@ The program prints:
 
 ## Sample Output – Accepted String
 
-📸 **Accepted Output Screenshot**
+📸 **Accepted Output**
 
-Add the image in your repository (for example inside an `images/` folder) and reference it here:
-
-```
-<img width="523" height="923" alt="image" src="https://github.com/user-attachments/assets/7efdc68b-cf60-4dc5-ade8-bfb6600ca693" />
-
-```
-
-```markdown
-
-```
+<img width="445" height="904" alt="image" src="https://github.com/user-attachments/assets/9b67437a-34ca-408c-8cb3-fb3b065b3763" />
 
 ---
 
 ## Sample Output – Rejected String
 
-📸 **Rejected Output Screenshot**
+<img width="443" height="130" alt="image" src="https://github.com/user-attachments/assets/1abbdac0-f1bb-4b61-8861-f117495a2f43" />
 
-Add the image in your repository and reference it here:
 
-```
-images/rejected_output.png
-```
-
-```markdown
-<img width="546" height="176" alt="image" src="https://github.com/user-attachments/assets/8718bbea-9701-4431-bd82-1c53a471b8b2" />
-
-```
+---
 
 ## How to Run
 
